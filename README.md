@@ -1,16 +1,28 @@
-## Hi there 👋
+# Yo, I'm EmilyF37791 🔐
 
-<!--
-**EmilyF37791/EmilyF37791** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer. Small tools, big plans.
 
-Here are some ideas to get you started:
+> Good evening! Building CLI tools. Mostly Go. Into espresso. Native Finnish, fluent Polish.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Quick intro
+
+- 🔭 Currently building a tiny web service
+- 💬 Ask me about databases
+
+### Tech I use
+
+- `Go & PostgreSQL`
+- `Zig`
+- `JavaScript`
+- `SQL`
+- `Python & FastAPI`
+
+### Currently
+
+- 🧪 Exploring APIs
+- 📍 Around Kuala Lumpur
+
+### Beyond code
+
+- Loves comics
+- Happiest with a coffee and a blank page
